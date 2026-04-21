@@ -1,0 +1,17 @@
+# PSA Enterprise Ontology demo — extend with jobs/pipelines as needed
+bundle:
+  name: psa_enterprise_ontology_demo
+
+targets:
+  dev:
+    default: true
+    mode: development
+    workspace: {}
+    variables:
+      catalog: main
+      # Domain-scoped schemas (created by SQL/notebooks)
+      schema_assets: psa_assets
+      schema_operations: psa_operations
+      schema_finance: psa_finance
+      schema_sustainability: psa_sustainability
+      schema_ontology: psa_ontology
